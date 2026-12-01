@@ -1455,6 +1455,21 @@
   .vfd-chip.var-stock::before{ content:'●'; color:var(--ok); margin-right:5px; font-size:10px; vertical-align:2px; }
   .vfd-chip.var-agotado{ text-decoration:line-through; color:var(--texto-3); }
   .det-especs{ margin-bottom:14px; }
+  /* Equivalentes sugeridos (producto agotado o búsqueda sin disponibles) */
+  .det-equiv{ margin:14px 0; padding:12px 14px; background:var(--azul-suave); border:1px solid #b8dfec; border-radius:var(--radio); }
+  .det-equiv-tit{ font-size:13px; font-weight:700; color:var(--tinta); margin-bottom:8px; }
+  .det-equiv-lista{ display:flex; flex-direction:column; gap:8px; }
+  .det-equiv-item{ display:flex; align-items:center; gap:10px; padding:8px 10px; background:#fff; border:1px solid var(--linea); border-radius:var(--radio); cursor:pointer; text-align:left; width:100%; font:inherit; transition:border-color .15s, box-shadow .15s; }
+  .det-equiv-item:hover{ border-color:var(--azul); box-shadow:0 2px 8px rgba(0,0,0,.06); }
+  .det-equiv-item img{ width:44px; height:44px; object-fit:contain; border-radius:4px; background:#fff; flex-shrink:0; }
+  .det-equiv-info{ flex:1; min-width:0; }
+  .det-equiv-info strong{ display:block; font-size:13.5px; color:var(--tinta); overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+  .det-equiv-info span{ display:block; font-size:12px; color:var(--texto-2); }
+  .det-equiv-precio{ font-weight:700; font-size:14px; color:var(--tinta); white-space:nowrap; }
+  .equiv-bloque{ margin:24px 0 8px; }
+  .equiv-bloque-cab{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:12px; padding:12px 14px; background:var(--azul-suave); border-left:4px solid var(--azul); border-radius:var(--radio); }
+  .equiv-bloque-cab h2{ margin:0; font-family:var(--display); font-size:20px; color:var(--tinta); }
+  .equiv-bloque-cab p{ margin:2px 0 0; font-size:13px; color:var(--texto-2); width:100%; }
 
 
   /* Pie de página con más información (beta) */
@@ -3799,7 +3814,19 @@ function render(lista){
     if (pf.firstChild){ cont.appendChild(pf.firstChild); conectarPanelFac(); }
   }
 
-  if (lista.length === 0){ empty.style.display = "block"; ocultarGuia(); return; }
+  if (lista.length === 0){
+    empty.style.display = "block";
+    ocultarGuia();
+    if (textoBusqueda){
+      const equivs = equivalentesPorTexto(textoBusqueda, 6);
+      if (equivs.length){
+        const blk = document.createElement('div');
+        blk.innerHTML = bloqueEquivHTML(equivs, 'No encontramos disponibilidad exacta para "' + textoBusqueda + '", pero estos modelos equivalentes cumplen las mismas especificaciones:');
+        if (blk.firstChild) cont.appendChild(blk.firstChild);
+      }
+    }
+    return;
+  }
   empty.style.display = "none";
 
   // Agrupar por la RUTA COMPLETA de categorías, en el orden de la tienda
@@ -3830,6 +3857,23 @@ function render(lista){
   estadoRender = { id: ++idRender, cola, gi: 0, pi: 0, grid: null, cont, sentinela };
   sentinela.querySelector('button').addEventListener('click', () => pintarTanda(TANDA_TARJETAS));
   pintarTanda(TANDA_TARJETAS);
+  if (textoBusqueda && lista.every(p => !p.disponible)){
+    const equivs = [], vistos = new Set(lista.map(x => x.modelo));
+    for (const p of lista.slice(0, 3)){
+      for (const eq of equivalentesDe(p, 4)){
+        if (vistos.has(eq.modelo)) continue;
+        vistos.add(eq.modelo);
+        equivs.push(eq);
+        if (equivs.length >= 6) break;
+      }
+      if (equivs.length >= 6) break;
+    }
+    if (equivs.length){
+      const blk = document.createElement('div');
+      blk.innerHTML = bloqueEquivHTML(equivs, 'Este modelo está agotado por ahora. Aquí tienes alternativas equivalentes disponibles:');
+      if (blk.firstChild) cont.appendChild(blk.firstChild);
+    }
+  }
   armarGuia(cola, textoBusqueda ? [] : (destacado && !seleccion.length ? prefijoComun(rutasDe(destacado)) : seleccion.slice(0, MAX_NIVELES)), textoBusqueda);
   if (observadorTandas) observadorTandas.disconnect();
   if ('IntersectionObserver' in window){
@@ -4958,6 +5002,142 @@ document.addEventListener('click', (e) => {
   if (b) abrirDetalle(b.getAttribute('data-var'));
 });
 
+/* ---------- Equivalentes sugeridos (agotados o sin resultados) ---------- */
+const EQUIV_SERIES = [
+  ['3RT10', '3RT50', '3RT20'],
+  ['3RV1', '3RV2', '3RV5', '3RV6'],
+  ['3RU1', '3RU2'],
+  ['LC1D', 'HGC', 'NXC', 'NC1'],
+  ['GV2', 'MMS'],
+];
+const EQUIV_OBLIG = new Set([
+  'corriente_ac3_a', 'corriente_a', 'potencia_kw', 'potencia_hp',
+  'ajuste_a_min', 'ajuste_a_max', 'tension_v', 'bobina', 'polos', 'fases',
+  'tension_control', 'alimentacion', 'tipo_equipo', 'tipo_sensor',
+  'clase_fusible', 'tension_salida_v', 'corriente_salida_a',
+]);
+const EQUIV_PRIMARIA = {
+  'Contactores': 'corriente_ac3_a',
+  'Variadores de Frecuencia': 'potencia_kw',
+  'Arrancadores Suaves': 'corriente_a',
+  'Breakers Automáticos': 'corriente_a',
+  'Breakers en Caja Moldeada': 'corriente_a',
+  'Breakers en Aire': 'corriente_a',
+  'Breakers para Transferencia': 'corriente_a',
+  'Seccionadores': 'corriente_a',
+  'Guardamotores': 'ajuste_a_min',
+  'Relés de Sobrecarga': 'ajuste_a_min',
+  'Fusibles Ultrarrápidos': 'corriente_a',
+};
+function _equivTensionCompat(a, b){
+  const na = String(a).match(/\d+/g) || [], nb = String(b).match(/\d+/g) || [];
+  if (!na.length || !nb.length) return false;
+  const acA = /\bac\b/i.test(a), dcA = /\bdc\b/i.test(a) && !/vac\/vdc/i.test(a);
+  const acB = /\bac\b/i.test(b), dcB = /\bdc\b/i.test(b) && !/vac\/vdc/i.test(b);
+  if ((acA && dcB) || (dcA && acB)) return false;
+  return na.some(v => nb.includes(v));
+}
+function _equivVal(k, a, b){
+  if (Array.isArray(a) || Array.isArray(b)){
+    const sa = Array.isArray(a) ? a : [a], sb = Array.isArray(b) ? b : [b];
+    return sa.some(x => sb.includes(x));
+  }
+  const sa = String(a).toLowerCase(), sb = String(b).toLowerCase();
+  if (sa === sb) return true;
+  if (k === 'bobina' || k === 'tension_control' || k === 'alimentacion') return _equivTensionCompat(a, b);
+  return false;
+}
+function _mismaSerieEquiv(m1, m2){
+  const u1 = String(m1 || '').toUpperCase(), u2 = String(m2 || '').toUpperCase();
+  return EQUIV_SERIES.some(g => g.some(pre => u1.startsWith(pre)) && g.some(pre => u2.startsWith(pre)));
+}
+function equivalentesDe(p, limite = 6){
+  if (!p) return [];
+  const catP = p.categoria_principal || '';
+  const sp = p._specs || {};
+  const prim = EQUIV_PRIMARIA[catP];
+  if (prim && sp[prim] == null && Object.keys(sp).length < 2) return [];
+  const out = [];
+  for (const c of productos){
+    if (!c.disponible || c.modelo === p.modelo) continue;
+    if ((c.categoria_principal || '') !== catP) continue;
+    const sc = c._specs || {};
+    if (prim && sp[prim] != null){
+      if (sc[prim] == null || !_equivVal(prim, sp[prim], sc[prim])) continue;
+    }
+    let incompat = false, score = 0;
+    for (const k of Object.keys(sp)){
+      if (k === 'serie') continue;
+      if (sp[k] != null && sc[k] != null){
+        if (_equivVal(k, sp[k], sc[k])) score += EQUIV_OBLIG.has(k) ? 25 : 10;
+        else if (EQUIV_OBLIG.has(k)){ incompat = true; break; }
+      }
+    }
+    if (incompat || score === 0) continue;
+    if ((c.marca || '').toUpperCase() === (p.marca || '').toUpperCase()) score += 50;
+    if (_mismaSerieEquiv(p.modelo, c.modelo)) score += 40;
+    if (p.descripcion && c.descripcion && p.descripcion.slice(0, 60) === c.descripcion.slice(0, 60)) score += 30;
+    if (esDeInventario(c)) score += 15;
+    out.push({ p: c, score });
+  }
+  out.sort((a, b) => b.score - a.score || (a.p.precio || 9e9) - (b.p.precio || 9e9));
+  return out.slice(0, limite).map(x => x.p);
+}
+function equivalentesPorTexto(texto, limite = 6){
+  const palabras = palabrasDe(texto);
+  if (!palabras.length) return [];
+  const agotado = productos.find(p => !p.disponible && coincideBusqueda(p, palabras));
+  if (agotado){
+    const eq = equivalentesDe(agotado, limite);
+    if (eq.length) return eq;
+  }
+  const qUp = String(texto || '').trim().toUpperCase().replace(/\s+/g, '');
+  if (qUp.length >= 5){
+    for (const grp of EQUIV_SERIES){
+      const pre = grp.find(x => qUp.startsWith(x));
+      if (!pre) continue;
+      const resto = qUp.slice(pre.length);
+      const encontrados = [];
+      for (const alt of grp){
+        if (alt === pre) continue;
+        const cand = alt + resto;
+        for (const c of productos){
+          if (!c.disponible) continue;
+          const mu = String(c.modelo || '').toUpperCase();
+          if (mu === cand || (resto.length >= 2 && mu.startsWith(cand.slice(0, alt.length + Math.min(3, resto.length))))) encontrados.push(c);
+        }
+      }
+      if (encontrados.length) return encontrados.slice(0, limite);
+    }
+  }
+  return [];
+}
+function fichaEquivHTML(p){
+  if (!p || p.disponible) return '';
+  const eq = equivalentesDe(p, 4);
+  if (!eq.length) return '';
+  return '<div class="det-equiv">' +
+    '<div class="det-equiv-tit">⚡ Modelos equivalentes disponibles</div>' +
+    '<div class="det-equiv-lista">' + eq.map(c =>
+      '<button type="button" class="det-equiv-item" data-var="' + escHtml(c.modelo) + '">' +
+        (c.imagen ? '<img src="' + c.imagen + '" alt="" loading="lazy">' : '') +
+        '<span class="det-equiv-info"><strong>' + escHtml(c.modelo) + '</strong><span>' + escHtml(c.marca || '') + ' · ' + escHtml(textoStock(c, 'Disponible')) + '</span></span>' +
+        '<span class="det-equiv-precio">' + formatoMoneda(precioMostrado(c)) + '</span>' +
+      '</button>'
+    ).join('') + '</div></div>';
+}
+function bloqueEquivHTML(lista, motivo){
+  if (!lista || !lista.length) return '';
+  return '<div class="equiv-bloque">' +
+    '<div class="equiv-bloque-cab">' +
+      '<h2>⚡ Alternativas equivalentes disponibles</h2>' +
+      '<p>' + escHtml(motivo) + '</p>' +
+    '</div>' +
+    '<div class="' + (esVistaTabla() ? 'grid tabla-xl' : 'grid') + '">' +
+      lista.map(p => tarjetaHTML(p)).join('') +
+    '</div></div>';
+}
+
 /* ---------- Mega menú ----------
    Escritorio: familias a la izquierda, sus categorías a la derecha.
    Celular: un paso a la vez (familias → categorías, con "Volver"). */
@@ -5397,6 +5577,7 @@ function abrirDetalle(modelo){
           bloqueAdminExistencias(p) +
           '<div><span class="estado ' + (p.disponible ? 'ok' : 'off') + '">' + (p.disponible ? estadoTexto : 'Agotado') + '</span></div>' +
         '</div>' +
+        fichaEquivHTML(p) +
         '<span class="det-desc-label">Descripción</span>' +
         '<div class="det-desc">' + (p.descripcion || 'Sin descripción disponible para este producto.') +
           enlacesOficialesHTML(p) +
