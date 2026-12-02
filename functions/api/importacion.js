@@ -40,6 +40,26 @@ function traducirCondicion(nombre) {
 
 const normTxt = (s) => String(s || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
 
+function limpiarDesc(html) {
+  let s = String(html || '')
+    .replace(/<style[\s\S]*?<\/style>/gi, ' ')
+    .replace(/<script[\s\S]*?<\/script>/gi, ' ')
+    .replace(/<[^>]+>/g, ' ')
+    .replace(/&nbsp;/gi, ' ')
+    .replace(/&amp;/gi, '&')
+    .replace(/&lt;/gi, '<')
+    .replace(/&gt;/gi, '>')
+    .replace(/&quot;/gi, '"')
+    .replace(/&#39;/gi, "'")
+    .replace(/\b(iainventory|chipsgate)\b/gi, '')
+    .replace(/\s+/g, ' ')
+    .trim();
+  if (s.length > 220) s = s.slice(0, 217).replace(/\s+\S*$/, '') + '…';
+  return s;
+}
+
+const ordenCond = (c) => /nuevo \(caja/i.test(c) ? 1 : /^nuevo/i.test(c) ? 0 : /reacond/i.test(c) ? 2 : /usado/i.test(c) ? 3 : 4;
+
 async function buscarShopifyPublico(base, q) {
   const r = await fetch(base + '/search?type=product&q=' + encodeURIComponent(q), {
     headers: { 'User-Agent': UA, Accept: 'text/html' },
@@ -70,19 +90,29 @@ async function buscarShopifyPublico(base, q) {
       .filter(v => v.disponible && v.precio != null && v.precio > 0);
     if (!variantes.length) continue;
 
-    // Elegir la variante disponible más económica (o agrupar si hay Nuevo y Usado)
-    variantes.sort((a, b) => a.precio - b.precio);
-    const mejor = variantes[0];
-    const cond = traducirCondicion(mejor.nombre || p.title);
+    // Agrupar variantes disponibles por condición (Nuevo, Reacondicionado, Usado…) conservando el menor precio de cada una
+    const porCond = new Map();
+    for (const v of variantes) {
+      const c = traducirCondicion(v.nombre || p.title);
+      const pv = precioImportacion(v.precio);
+      if (!porCond.has(c) || pv < porCond.get(c)) porCond.set(c, pv);
+    }
+    const opciones = [...porCond.entries()]
+      .map(([condicion, precio]) => ({ condicion, precio }))
+      .sort((a, b) => (ordenCond(a.condicion) - ordenCond(b.condicion)) || (a.precio - b.precio));
+
+    const principal = opciones[0];
     const img = p.featured_image ? (String(p.featured_image).startsWith('//') ? 'https:' + p.featured_image : p.featured_image) : '';
 
     out.push({
       titulo: String(p.title).trim(),
+      descripcion: limpiarDesc(p.description || ''),
       img: img ? img + (img.includes('?') ? '&' : '?') + 'width=300' : '',
-      precio: precioImportacion(mejor.precio),
-      condicion: cond,
+      precio: principal.precio,
+      condicion: principal.condicion,
+      opciones,
       entrega: ENTREGA_TXT,
-      _esNuevo: cond.startsWith('Nuevo') ? 1 : 0,
+      _esNuevo: principal.condicion.startsWith('Nuevo') ? 1 : 0,
     });
   }
   return out;
@@ -111,7 +141,7 @@ export async function onRequestGet({ request }) {
       const k = normTxt(it.titulo).slice(0, 40) + '|' + it.condicion + '|' + it.precio;
       if (vistos.has(k)) continue;
       vistos.add(k);
-      items.push({ titulo: it.titulo, img: it.img, precio: it.precio, condicion: it.condicion, entrega: it.entrega });
+      items.push({ titulo: it.titulo, descripcion: it.descripcion, img: it.img, precio: it.precio, condicion: it.condicion, opciones: it.opciones, entrega: it.entrega });
       if (items.length >= 8) break;
     }
 
