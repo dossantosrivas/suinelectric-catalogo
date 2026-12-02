@@ -1471,6 +1471,15 @@
   .equiv-bloque-cab{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:8px; margin-bottom:12px; padding:12px 14px; background:var(--azul-suave); border-left:4px solid var(--azul); border-radius:var(--radio); }
   .equiv-bloque-cab h2{ margin:0; font-family:var(--display); font-size:20px; color:var(--tinta); }
   .equiv-bloque-cab p{ margin:2px 0 0; font-size:13px; color:var(--texto-2); width:100%; }
+  /* Sugerencias bajo importación (/api/importacion) */
+  .import-bloque{ margin:24px 0 8px; }
+  .import-cab{ display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:6px; margin-bottom:12px; padding:12px 14px; background:#fff8e6; border-left:4px solid var(--amarillo); border-radius:var(--radio); }
+  .import-cab h2{ margin:0; font-family:var(--display); font-size:20px; color:var(--tinta); }
+  .import-cab p{ margin:2px 0 0; font-size:13px; color:var(--texto-2); width:100%; }
+  .import-cargando{ padding:12px 14px; font-size:13.5px; color:var(--texto-2); background:#fff; border:1px dashed var(--linea); border-radius:var(--radio); }
+  .import-badges{ display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 4px; }
+  .import-badge{ display:inline-block; font-size:11.5px; font-weight:600; padding:2px 8px; border-radius:10px; background:#eef4f7; color:var(--tinta); }
+  .import-badge.entrega{ background:#fff5d6; color:#7a5200; }
 
 
   /* Pie de página con más información (beta) */
@@ -3764,6 +3773,77 @@ function ordenarGrupo(lista){
   return ordenarPorJerarquia(lista); // 'jerarquia' (por defecto)
 }
 
+/* ---------- Sugerencias bajo importación (/api/importacion) ---------- */
+const cacheImportacion = new Map();
+let _impTimer = null;
+function tarjetaImportacionHTML(it){
+  const precioTxt = it.precio != null ? formatoMoneda(it.precio) : 'Consultar';
+  const msg = 'Hola, quiero cotizar bajo importación (' + (it.entrega || '2 a 3 semanas') + '): ' + it.titulo + (it.precio != null ? ' · Ref. ' + precioTxt : '');
+  const l = waLinks(msg);
+  return '<div class="card">' +
+    '<div class="thumb ' + (it.img ? '' : 'sin-imagen') + '">' +
+      (it.img ? '<img src="' + escHtml(it.img) + '" alt="' + escHtml(it.titulo) + '" loading="lazy">' : 'Sin imagen') +
+    '</div>' +
+    '<div class="card-body">' +
+      '<div class="modelo">' + escHtml(it.titulo) + '</div>' +
+      '<div class="import-badges">' +
+        (it.condicion ? '<span class="import-badge">' + escHtml(it.condicion) + '</span>' : '') +
+        '<span class="import-badge entrega">⏱ ' + escHtml(it.entrega || '2 a 3 semanas') + '</span>' +
+      '</div>' +
+      '<div class="price-row"><div class="precio-box">' +
+        '<span class="precio-linea"><span class="precio">' + precioTxt + '</span></span>' +
+        '<span class="precio-nota">precio estimado · importación (' + escHtml(it.entrega || '2 a 3 semanas') + ')</span>' +
+      '</div></div>' +
+      '<div class="card-actions">' +
+        '<div class="wa-row">' +
+          '<a class="btn btn-wa" href="' + l.prioritario + '" target="_blank" rel="noopener">' + ICONO_WA + '0412</a>' +
+          '<a class="btn btn-wa btn-wa-2" href="' + l.secundario + '" target="_blank" rel="noopener">' + ICONO_WA + '0424</a>' +
+        '</div>' +
+      '</div>' +
+    '</div>' +
+  '</div>';
+}
+function bloqueImportacionHTML(items){
+  if (!items || !items.length) return '';
+  return '<div class="import-cab">' +
+      '<h2>✈️ Disponible bajo importación (2 a 3 semanas)</h2>' +
+      '<p>Precio estimado puesto en Venezuela · Tiempo de entrega estimado: 2 a 3 semanas (sujeto a confirmación de peso).</p>' +
+    '</div>' +
+    '<div class="grid">' + items.map(tarjetaImportacionHTML).join('') + '</div>';
+}
+async function cargarImportacion(q, cont, rid){
+  const qLimpia = String(q || '').trim();
+  if (qLimpia.length < 3 || !cont) return;
+  const key = qLimpia.toLowerCase();
+  const wrap = document.createElement('div');
+  wrap.className = 'import-bloque';
+  if (cacheImportacion.has(key)){
+    const items = cacheImportacion.get(key);
+    if (!items || !items.length) return;
+    wrap.innerHTML = bloqueImportacionHTML(items);
+    cont.appendChild(wrap);
+    return;
+  }
+  wrap.innerHTML = '<div class="import-cargando">✈️ Buscando disponibilidad bajo importación (2 a 3 semanas)…</div>';
+  cont.appendChild(wrap);
+  clearTimeout(_impTimer);
+  _impTimer = setTimeout(async () => {
+    if (rid !== idRender || !wrap.isConnected) return;
+    try {
+      const r = await fetch('/api/importacion?q=' + encodeURIComponent(qLimpia));
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      const j = await r.json();
+      const items = Array.isArray(j && j.items) ? j.items : [];
+      cacheImportacion.set(key, items);
+      if (rid !== idRender || !wrap.isConnected) return;
+      if (!items.length){ wrap.remove(); return; }
+      wrap.innerHTML = bloqueImportacionHTML(items);
+    } catch (e) {
+      if (wrap.isConnected) wrap.remove();
+    }
+  }, 650);
+}
+
 function render(lista){
   actualizarControles();
   const cont = document.getElementById('contenido');
@@ -3825,6 +3905,7 @@ function render(lista){
         blk.innerHTML = bloqueEquivHTML(equivs, 'No encontramos disponibilidad exacta para "' + textoBusqueda + '", pero estos modelos equivalentes cumplen las mismas especificaciones:');
         if (blk.firstChild) cont.appendChild(blk.firstChild);
       }
+      if (textoBusqueda.length >= 3) cargarImportacion(textoBusqueda, cont, ++idRender);
     }
     return;
   }
@@ -3874,6 +3955,7 @@ function render(lista){
       blk.innerHTML = bloqueEquivHTML(equivs, 'Este modelo está agotado por ahora. Aquí tienes alternativas equivalentes disponibles:');
       if (blk.firstChild) cont.appendChild(blk.firstChild);
     }
+    if (textoBusqueda.length >= 3) cargarImportacion(textoBusqueda, cont, idRender);
   }
   armarGuia(cola, textoBusqueda ? [] : (destacado && !seleccion.length ? prefijoComun(rutasDe(destacado)) : seleccion.slice(0, MAX_NIVELES)), textoBusqueda);
   if (observadorTandas) observadorTandas.disconnect();
