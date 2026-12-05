@@ -1,6 +1,6 @@
 {
   "fuente": "https://grupo-electricos.com",
-  "generado": "2026-12-04T19:39:15.304Z",
+  "generado": "2026-12-05T19:35:52.656Z",
   "total_categorias": 3982,
   "arbol": [
     {
@@ -15992,7 +15992,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/",
       "nivel": 1,
       "padre": null,
-      "productos": 378,
+      "productos": 379,
       "es_modelo": false,
       "hijos": [
         {
@@ -16002,7 +16002,7 @@
           "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/",
           "nivel": 2,
           "padre": "contactores-2",
-          "productos": 95,
+          "productos": 96,
           "es_modelo": false,
           "hijos": [
             {
@@ -16012,7 +16012,7 @@
               "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/",
               "nivel": 3,
               "padre": "contactores-2/accesorios-contactores-2",
-              "productos": 77,
+              "productos": 78,
               "es_modelo": false,
               "hijos": [
                 {
@@ -16022,7 +16022,7 @@
                   "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas/",
                   "nivel": 4,
                   "padre": "contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5",
-                  "productos": 15,
+                  "productos": 16,
                   "es_modelo": false,
                   "hijos": [
                     {
@@ -16100,7 +16100,7 @@
                       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas/tamano-s3/",
                       "nivel": 5,
                       "padre": "contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas",
-                      "productos": 4,
+                      "productos": 5,
                       "es_modelo": false,
                       "hijos": [
                         {
@@ -16110,7 +16110,7 @@
                           "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas/tamano-s3/3rt1944-5ag21/",
                           "nivel": 6,
                           "padre": "contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas/tamano-s3",
-                          "productos": 1,
+                          "productos": 2,
                           "es_modelo": true,
                           "hijos": []
                         },
@@ -59179,7 +59179,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/",
       "nivel": 1,
       "padre": null,
-      "productos": 378,
+      "productos": 379,
       "es_modelo": false
     },
     {
@@ -59189,7 +59189,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/",
       "nivel": 2,
       "padre": "contactores-2",
-      "productos": 95,
+      "productos": 96,
       "es_modelo": false
     },
     {
@@ -59199,7 +59199,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/",
       "nivel": 3,
       "padre": "contactores-2/accesorios-contactores-2",
-      "productos": 77,
+      "productos": 78,
       "es_modelo": false
     },
     {
@@ -59209,7 +59209,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas/",
       "nivel": 4,
       "padre": "contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5",
-      "productos": 15,
+      "productos": 16,
       "es_modelo": false
     },
     {
@@ -59279,7 +59279,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas/tamano-s3/",
       "nivel": 5,
       "padre": "contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas",
-      "productos": 4,
+      "productos": 5,
       "es_modelo": false
     },
     {
@@ -59289,7 +59289,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas/tamano-s3/3rt1944-5ag21/",
       "nivel": 6,
       "padre": "contactores-2/accesorios-contactores-2/sirius-3rh1-3rt1-3rt5/bobinas/tamano-s3",
-      "productos": 1,
+      "productos": 2,
       "es_modelo": true
     },
     {
