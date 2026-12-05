@@ -77,8 +77,8 @@ const REGLAS_KDRIVE = [
   {
     re: /^KD700/,
     pagina: 'https://www.keasyautomation.com/products-details-54-153.html',
-    pdf: 'https://www.manualslib.com/manuals/3579165/K-Easy-Automation-Kd700-4t-0-75gb-1-5pb.html',
-    pdfTexto: 'Manual de usuario',
+    pdf: 'https://www.thefrequencyinverters.com/uploads/KD700_EN-Website-2025031821.pdf',
+    pdfTexto: 'Manual (PDF)',
   },
 ];
 
