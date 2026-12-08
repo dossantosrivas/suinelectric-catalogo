@@ -269,6 +269,7 @@
   <url><loc>https://suinelectric.com/c/control-de-motores/contactores/sirius-3rt/tamano-s0/bobina-corriente-continua</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/contactores/sirius-3rt/tamano-s0/bobina-corriente-continua/25-amp</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/11-a-16-amp</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://suinelectric.com/c/sensores-e-instrumentacion/finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-56-mm-ip67</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/guardamotores/termomagneticos-sirius-3rv/4-5-a-6-3-amp</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/guardamotores/termomagneticos-sirius-3rv/1-1-a-1-6-amp</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/contactores/sirius-3rt/tamano-s0/bobina-corriente-alterna/12-amp</loc><lastmod>2026-12-08</lastmod></url>
@@ -414,7 +415,6 @@
   <url><loc>https://suinelectric.com/c/control-de-motores/reles-de-supervision-y-control/rele-de-supervision-3ug/nivel</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/automatizacion-y-plc/periferia-descentralizada/et-200sp/entradas-digitales</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/automatizacion-y-plc/paneles-hmi/basico-1ra-generacion</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://suinelectric.com/c/sensores-e-instrumentacion/finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-56-mm-ip67</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/guardamotores/termomagneticos-sirius-3rv/80-a-100-amp</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/guardamotores/termomagneticos-sirius-3rv/70-a-90-amp</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/guardamotores/termomagneticos-sirius-3rv/28-a-40-amp</loc><lastmod>2026-12-08</lastmod></url>
@@ -2507,6 +2507,7 @@
   <url><loc>https://suinelectric.com/p/3ru6126-1eb0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3rt1026-1bb40</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru1126-4ab0</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://suinelectric.com/p/3se5122-0ch01</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3rv6011-1ga10</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3rv2011-1aa10</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3rt1024-1an20</loc><lastmod>2026-12-08</lastmod></url>
@@ -2634,6 +2635,7 @@
   <url><loc>https://suinelectric.com/p/3ru5156-2xb2</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru1146-4lb0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru5146-4jb0</loc><lastmod>2026-12-08</lastmod></url>
+  <url><loc>https://suinelectric.com/p/3ru6126-4db0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru6126-1jb0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru2126-1hb0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru1116-1hb0</loc><lastmod>2026-12-08</lastmod></url>
@@ -2641,7 +2643,6 @@
   <url><loc>https://suinelectric.com/p/3ug4501-1aw30</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/6es7131-6bh00-0ba0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/6av6647-0ak11-3ax0</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://suinelectric.com/p/3se5122-0ch01</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3se5122-0ce01</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3se5000-0ae01</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3rv5041-4ma10</loc><lastmod>2026-12-08</lastmod></url>
@@ -3386,7 +3387,6 @@
   <url><loc>https://suinelectric.com/p/3ru6126-4eb0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru2126-4eb0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru6126-4nb0</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://suinelectric.com/p/3ru6126-4db0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru2126-4db0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru6126-4cb0</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ru2126-4cb0</loc><lastmod>2026-12-08</lastmod></url>
@@ -5289,8 +5289,6 @@
   <url><loc>https://suinelectric.com/p/1794-ie8</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/1794-ie4xoe2</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/1794-ib16</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://suinelectric.com/p/1794-asb</loc><lastmod>2026-12-08</lastmod></url>
-  <url><loc>https://suinelectric.com/p/1794-adn</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/1756-tbnh-a</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/1756-tbch-a</loc><lastmod>2026-12-08</lastmod></url>
   <url><loc>https://suinelectric.com/p/1756-ob16i</loc><lastmod>2026-12-08</lastmod></url>
