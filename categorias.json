@@ -1,7 +1,7 @@
 {
   "fuente": "https://grupo-electricos.com",
-  "generado": "2026-12-08T23:07:32.247Z",
-  "total_categorias": 3980,
+  "generado": "2026-12-10T01:55:21.220Z",
+  "total_categorias": 3982,
   "arbol": [
     {
       "clave": "allen-bradley",
@@ -10,7 +10,7 @@
       "url": "https://grupo-electricos.com/product-category/allen-bradley/",
       "nivel": 1,
       "padre": null,
-      "productos": 16,
+      "productos": 18,
       "es_modelo": false,
       "hijos": [
         {
@@ -109,9 +109,31 @@
           "url": "https://grupo-electricos.com/product-category/allen-bradley/flex-i-o/",
           "nivel": 2,
           "padre": "allen-bradley",
-          "productos": 8,
+          "productos": 10,
           "es_modelo": false,
           "hijos": [
+            {
+              "clave": "allen-bradley/flex-i-o/1794-adn",
+              "nombre": "1794-ADN",
+              "slug": "1794-adn",
+              "url": "https://grupo-electricos.com/product-category/allen-bradley/flex-i-o/1794-adn/",
+              "nivel": 3,
+              "padre": "allen-bradley/flex-i-o",
+              "productos": 1,
+              "es_modelo": true,
+              "hijos": []
+            },
+            {
+              "clave": "allen-bradley/flex-i-o/1794-asb",
+              "nombre": "1794-ASB",
+              "slug": "1794-asb",
+              "url": "https://grupo-electricos.com/product-category/allen-bradley/flex-i-o/1794-asb/",
+              "nivel": 3,
+              "padre": "allen-bradley/flex-i-o",
+              "productos": 1,
+              "es_modelo": true,
+              "hijos": []
+            },
             {
               "clave": "allen-bradley/flex-i-o/1794-ib16",
               "nombre": "1794-IB16",
@@ -44917,7 +44939,7 @@
       "url": "https://grupo-electricos.com/product-category/allen-bradley/",
       "nivel": 1,
       "padre": null,
-      "productos": 16,
+      "productos": 18,
       "es_modelo": false
     },
     {
@@ -45007,8 +45029,28 @@
       "url": "https://grupo-electricos.com/product-category/allen-bradley/flex-i-o/",
       "nivel": 2,
       "padre": "allen-bradley",
-      "productos": 8,
+      "productos": 10,
       "es_modelo": false
+    },
+    {
+      "clave": "allen-bradley/flex-i-o/1794-adn",
+      "nombre": "1794-ADN",
+      "slug": "1794-adn",
+      "url": "https://grupo-electricos.com/product-category/allen-bradley/flex-i-o/1794-adn/",
+      "nivel": 3,
+      "padre": "allen-bradley/flex-i-o",
+      "productos": 1,
+      "es_modelo": true
+    },
+    {
+      "clave": "allen-bradley/flex-i-o/1794-asb",
+      "nombre": "1794-ASB",
+      "slug": "1794-asb",
+      "url": "https://grupo-electricos.com/product-category/allen-bradley/flex-i-o/1794-asb/",
+      "nivel": 3,
+      "padre": "allen-bradley/flex-i-o",
+      "productos": 1,
+      "es_modelo": true
     },
     {
       "clave": "allen-bradley/flex-i-o/1794-ib16",
