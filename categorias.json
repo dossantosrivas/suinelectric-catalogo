@@ -1,7 +1,7 @@
 {
   "fuente": "https://grupo-electricos.com",
-  "generado": "2026-12-10T01:55:21.220Z",
-  "total_categorias": 3982,
+  "generado": "2026-12-11T04:12:46.605Z",
+  "total_categorias": 3980,
   "arbol": [
     {
       "clave": "allen-bradley",
@@ -31941,7 +31941,7 @@
       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/",
       "nivel": 1,
       "padre": null,
-      "productos": 142,
+      "productos": 140,
       "es_modelo": false,
       "hijos": [
         {
@@ -32087,7 +32087,7 @@
           "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/",
           "nivel": 2,
           "padre": "reles-de-sobrecarga",
-          "productos": 118,
+          "productos": 116,
           "es_modelo": false,
           "hijos": [
             {
@@ -32639,7 +32639,7 @@
               "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/",
               "nivel": 3,
               "padre": "reles-de-sobrecarga/reles-bimetalicos",
-              "productos": 42,
+              "productos": 40,
               "es_modelo": false,
               "hijos": [
                 {
@@ -32863,7 +32863,7 @@
                   "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/",
                   "nivel": 4,
                   "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0",
-                  "productos": 3,
+                  "productos": 2,
                   "es_modelo": false,
                   "hijos": [
                     {
@@ -32871,17 +32871,6 @@
                       "nombre": "3RU1126-1CB0",
                       "slug": "3ru1126-1cb0",
                       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru1126-1cb0/",
-                      "nivel": 5,
-                      "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0",
-                      "productos": 1,
-                      "es_modelo": true,
-                      "hijos": []
-                    },
-                    {
-                      "clave": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru2126-1cb0",
-                      "nombre": "3RU2126-1CB0",
-                      "slug": "3ru2126-1cb0",
-                      "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru2126-1cb0/",
                       "nivel": 5,
                       "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0",
                       "productos": 1,
@@ -33202,7 +33191,7 @@
                   "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/",
                   "nivel": 4,
                   "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0",
-                  "productos": 4,
+                  "productos": 3,
                   "es_modelo": false,
                   "hijos": [
                     {
@@ -33210,17 +33199,6 @@
                       "nombre": "3RU2126-1GB0",
                       "slug": "3ru2126-1gb0",
                       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru2126-1gb0/",
-                      "nivel": 5,
-                      "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0",
-                      "productos": 1,
-                      "es_modelo": true,
-                      "hijos": []
-                    },
-                    {
-                      "clave": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru6126-1gb0",
-                      "nombre": "3RU6126-1GB0",
-                      "slug": "3ru6126-1gb0",
-                      "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru6126-1gb0/",
                       "nivel": 5,
                       "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0",
                       "productos": 1,
@@ -73349,7 +73327,7 @@
       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/",
       "nivel": 1,
       "padre": null,
-      "productos": 142,
+      "productos": 140,
       "es_modelo": false
     },
     {
@@ -73479,7 +73457,7 @@
       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/",
       "nivel": 2,
       "padre": "reles-de-sobrecarga",
-      "productos": 118,
+      "productos": 116,
       "es_modelo": false
     },
     {
@@ -73969,7 +73947,7 @@
       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/",
       "nivel": 3,
       "padre": "reles-de-sobrecarga/reles-bimetalicos",
-      "productos": 42,
+      "productos": 40,
       "es_modelo": false
     },
     {
@@ -74169,7 +74147,7 @@
       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/",
       "nivel": 4,
       "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0",
-      "productos": 3,
+      "productos": 2,
       "es_modelo": false
     },
     {
@@ -74177,16 +74155,6 @@
       "nombre": "3RU1126-1CB0",
       "slug": "3ru1126-1cb0",
       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru1126-1cb0/",
-      "nivel": 5,
-      "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0",
-      "productos": 1,
-      "es_modelo": true
-    },
-    {
-      "clave": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru2126-1cb0",
-      "nombre": "3RU2126-1CB0",
-      "slug": "3ru2126-1cb0",
-      "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru2126-1cb0/",
       "nivel": 5,
       "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/18-a-25-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0",
       "productos": 1,
@@ -74469,7 +74437,7 @@
       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/",
       "nivel": 4,
       "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0",
-      "productos": 4,
+      "productos": 3,
       "es_modelo": false
     },
     {
@@ -74477,16 +74445,6 @@
       "nombre": "3RU2126-1GB0",
       "slug": "3ru2126-1gb0",
       "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru2126-1gb0/",
-      "nivel": 5,
-      "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0",
-      "productos": 1,
-      "es_modelo": true
-    },
-    {
-      "clave": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru6126-1gb0",
-      "nombre": "3RU6126-1GB0",
-      "slug": "3ru6126-1gb0",
-      "url": "https://grupo-electricos.com/product-category/reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0/3ru6126-1gb0/",
       "nivel": 5,
       "padre": "reles-de-sobrecarga/reles-bimetalicos/3ru11-26-3u21-26-3ru61-26-tamano-s0/45-a-63-amp-3ru11-26-3u21-26-3ru61-26-tamano-s0",
       "productos": 1,
