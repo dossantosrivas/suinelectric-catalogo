@@ -329,6 +329,7 @@
   <url><loc>https://suinelectric.com/c/control-de-motores/contactores/accesorios/sirius-3rh1-3rt1-3rt5/bobinas/tamano-s3</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/tableros-cableado-y-neumatica/cableado-y-accesorios-para-tableros</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/tableros-cableado-y-neumatica/cableado-y-accesorios-para-tableros/rieles</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://suinelectric.com/c/proteccion-electrica/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accionamientos-motorizados</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/proteccion-electrica/breakers-automaticos/serie-5sl4-10-ka-400-vac</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/proteccion-electrica/breakers-automaticos/serie-5sl4-10-ka-400-vac/3-fases</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/sensores-e-instrumentacion/sensores-de-proximidad/opticos/compactos-s6-s60-s62</loc><lastmod>2026-12-16</lastmod></url>
@@ -351,7 +352,6 @@
   <url><loc>https://suinelectric.com/c/automatizacion-y-plc/fuentes-de-alimentacion/sitop/120-240-vac/10-amp</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/contactores/sirius-3rt/tamano-s0/bobina-corriente-continua/17-amp</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/control-de-motores/contactores/accesorios/sirius-3rh1-3rt1-3rt5/enclavamientos-mecanicos</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://suinelectric.com/c/proteccion-electrica/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accionamientos-motorizados</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/proteccion-electrica/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/contactos-auxiliares-y-de-alarma</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/proteccion-electrica/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-36-25-ka-240-415-vac/dispardor-de-sobrecarga-regulable</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/c/proteccion-electrica/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-36-25-ka-240-415-vac/dispardor-de-sobrecarga-regulable/3-polos-tm210-atfm</loc><lastmod>2026-12-16</lastmod></url>
@@ -2552,6 +2552,7 @@
   <url><loc>https://suinelectric.com/p/3rh2911-1ga40</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/3rt1945-5ag21</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/5st1142</loc><lastmod>2026-12-16</lastmod></url>
+  <url><loc>https://suinelectric.com/p/3vt9500-3mq00</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/3vl9400-1uh00</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/5sl6340-7mb</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/5sl6316-7</loc><lastmod>2026-12-16</lastmod></url>
@@ -2586,7 +2587,6 @@
   <url><loc>https://suinelectric.com/p/3rt2016-1af01</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/3ra1924-2b</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/3rt1936-6a</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://suinelectric.com/p/3vt9500-3mq00</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/3vt9500-2af10</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/3vt9324-4tf30</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/3vt2725-2aa36-0250</loc><lastmod>2026-12-16</lastmod></url>
@@ -4376,7 +4376,6 @@
   <url><loc>https://suinelectric.com/p/ai16-12iv</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/ai16-12bu</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/ai10-12rd</loc><lastmod>2026-12-16</lastmod></url>
-  <url><loc>https://suinelectric.com/p/ai10-12bn</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/ai1-5-8bk</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/ai1-0-8rd</loc><lastmod>2026-12-16</lastmod></url>
   <url><loc>https://suinelectric.com/p/ai0-75-8gy</loc><lastmod>2026-12-16</lastmod></url>

@@ -1,7 +1,7 @@
 {
   "fuente": "https://grupo-electricos.com",
-  "generado": "2026-12-16T06:01:39.706Z",
-  "total_categorias": 3982,
+  "generado": "2026-12-16T21:31:57.561Z",
+  "total_categorias": 3981,
   "arbol": [
     {
       "clave": "allen-bradley",
@@ -14443,7 +14443,7 @@
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/",
       "nivel": 1,
       "padre": null,
-      "productos": 86,
+      "productos": 85,
       "es_modelo": false,
       "hijos": [
         {
@@ -15177,7 +15177,7 @@
           "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/terminales-de-punta/",
           "nivel": 2,
           "padre": "cableado-y-accesorios-para-tableros",
-          "productos": 22,
+          "productos": 21,
           "es_modelo": false,
           "hijos": [
             {
@@ -15254,7 +15254,7 @@
               "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos/",
               "nivel": 3,
               "padre": "cableado-y-accesorios-para-tableros/terminales-de-punta",
-              "productos": 17,
+              "productos": 16,
               "es_modelo": false,
               "hijos": [
                 {
@@ -15284,17 +15284,6 @@
                   "nombre": "AI1,0-8RD",
                   "slug": "ai10-8rd",
                   "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos/ai10-8rd/",
-                  "nivel": 4,
-                  "padre": "cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos",
-                  "productos": 1,
-                  "es_modelo": true,
-                  "hijos": []
-                },
-                {
-                  "clave": "cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos/ai10-12bn",
-                  "nombre": "AI10-12BN",
-                  "slug": "ai10-12bn",
-                  "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos/ai10-12bn/",
                   "nivel": 4,
                   "padre": "cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos",
                   "productos": 1,
@@ -57789,7 +57778,7 @@
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/",
       "nivel": 1,
       "padre": null,
-      "productos": 86,
+      "productos": 85,
       "es_modelo": false
     },
     {
@@ -58449,7 +58438,7 @@
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/terminales-de-punta/",
       "nivel": 2,
       "padre": "cableado-y-accesorios-para-tableros",
-      "productos": 22,
+      "productos": 21,
       "es_modelo": false
     },
     {
@@ -58519,7 +58508,7 @@
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos/",
       "nivel": 3,
       "padre": "cableado-y-accesorios-para-tableros/terminales-de-punta",
-      "productos": 17,
+      "productos": 16,
       "es_modelo": false
     },
     {
@@ -58547,16 +58536,6 @@
       "nombre": "AI1,0-8RD",
       "slug": "ai10-8rd",
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos/ai10-8rd/",
-      "nivel": 4,
-      "padre": "cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos",
-      "productos": 1,
-      "es_modelo": true
-    },
-    {
-      "clave": "cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos/ai10-12bn",
-      "nombre": "AI10-12BN",
-      "slug": "ai10-12bn",
-      "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos/ai10-12bn/",
       "nivel": 4,
       "padre": "cableado-y-accesorios-para-tableros/terminales-de-punta/sencillos",
       "productos": 1,
