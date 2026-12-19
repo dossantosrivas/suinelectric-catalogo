@@ -2556,7 +2556,22 @@ select:hover,select:focus,input[type="number"]:hover,input[type="number"]:focus,
                 load(K_REG).forEach(r => {
                     if ((r.control || '').startsWith(prefix)) max = Math.max(max, parseInt(r.control.slice(prefix.length), 10) || 0);
                 });
+                try {
+                    if (window.parent && window.parent !== window && typeof window.parent.SuinMaxNumero === 'function') {
+                        max = Math.max(max, window.parent.SuinMaxNumero(prefix) || 0);
+                    }
+                } catch (e) {}
                 return prefix + pad(max + 1, 3);
+            };
+            const controlEnUso = (ctrl, exclId) => {
+                if (!ctrl) return false;
+                if (load(K_REG).some(r => r.control === ctrl && r.id !== exclId)) return true;
+                try {
+                    if (window.parent && window.parent !== window && typeof window.parent.SuinExisteNumero === 'function') {
+                        return !!window.parent.SuinExisteNumero(ctrl, exclId ? ('d_cot_' + exclId) : null, exclId);
+                    }
+                } catch (e) {}
+                return false;
             };
 
             // ---------- Clientes ----------
@@ -2769,10 +2784,16 @@ select:hover,select:focus,input[type="number"]:hover,input[type="number"]:focus,
                 const count = el.tbody.querySelectorAll('.item-row').length;
                 if (!count && silent) return false;
                 const reg = loadAll(K_REG).filter(x => !x.deleted);
-                // Si se cambió el número de control, se trata como otro documento
+                // Si se cambió el número de control, se trata como otro documento (nunca pisar otro registro con el mismo número)
                 let i = currentId ? reg.findIndex(r => r.id === currentId) : -1;
                 if (i >= 0 && reg[i].control !== s.control) i = -1;
-                if (i < 0) i = reg.findIndex(r => r.control === s.control);
+                const exclId = i >= 0 ? reg[i].id : null;
+                if (controlEnUso(s.control, exclId)) {
+                    const viejo = s.control;
+                    s.control = nextControl(s.tipo);
+                    el.control.innerText = s.control;
+                    if (!silent) toast(`El número ${viejo} ya existía; se asignó ${s.control}`);
+                }
                 const rec = {
                     id: i >= 0 ? reg[i].id : uid(),
                     tipo: s.tipo, control: s.control, fecha: s.fecha, cliente: s.cliente,

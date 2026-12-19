@@ -1238,6 +1238,12 @@ const nextNumero = (tipo, fecha) => {
   Store.all('docs').forEach(d => { if ((d.numero || '').startsWith(pref)) max = Math.max(max, parseInt(d.numero.slice(pref.length), 10) || 0); });
   return pref + pad(max + 1, 3);
 };
+window.SuinMaxNumero = (pref) => {
+  let max = 0;
+  Store.all('docs').forEach(d => { if ((d.numero || '').startsWith(pref)) max = Math.max(max, parseInt(d.numero.slice(pref.length), 10) || 0); });
+  return max;
+};
+window.SuinExisteNumero = (numDoc, docId, cotId) => Store.all('docs').some(d => d.numero === numDoc && d.id !== docId && (!cotId || d.cotId !== cotId));
 
 /* precios del catálogo web */
 const precioWeb = (p) => { if (!(p.precio > 0)) return null; if (p.src !== 's' && p.src !== 'e') return p.precio; return Math.ceil(p.precio * (1 - num(CFG().descWeb) / 100) - 1e-9); };
@@ -7454,7 +7460,7 @@ const Cot = (() => {
       firmas: s.sign ? s.sign !== 'hide' : tipo === 'nota', archivo: s.fileCustom === 'true' ? (s.file || '') : '',
       estado: prev && prev.estado ? prev.estado : (tipo === 'oferta' ? 'abierta' : 'activa'),
       pagos: (prev && prev.pagos) || [], notas: (prev && prev.notas) || '',
-      afectaStock: tipo === 'nota' && !esHistorial(r), historial: tipo === 'nota' && esHistorial(r), fuente: 'cotizador', cotId: r.id, cotMod: modOf(r), cotRaw: r,
+      afectaStock: tipo === 'nota' && !esHistorial(r), historial: tipo === 'nota' && esHistorial(r), fuente: (prev && prev.fuente) || 'cotizador', cotId: r.id, cotMod: modOf(r), cotRaw: r,
       vendedor: r.vendedor || (prev && prev.vendedor) || '',
       creado: (prev && prev.creado) || new Date(r.creado || Date.now()).toISOString()
     });
