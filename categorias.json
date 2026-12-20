@@ -1,7 +1,7 @@
 {
   "fuente": "https://grupo-electricos.com",
-  "generado": "2026-12-17T17:42:38.471Z",
-  "total_categorias": 3980,
+  "generado": "2026-12-20T17:14:48.134Z",
+  "total_categorias": 3982,
   "arbol": [
     {
       "clave": "allen-bradley",
@@ -6520,7 +6520,7 @@
       "url": "https://grupo-electricos.com/product-category/balizas-luminosas-acusticas/",
       "nivel": 1,
       "padre": null,
-      "productos": 59,
+      "productos": 60,
       "es_modelo": false,
       "hijos": [
         {
@@ -6530,7 +6530,7 @@
           "url": "https://grupo-electricos.com/product-category/balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios/",
           "nivel": 2,
           "padre": "balizas-luminosas-acusticas",
-          "productos": 23,
+          "productos": 24,
           "es_modelo": false,
           "hijos": [
             {
@@ -6549,6 +6549,17 @@
               "nombre": "8WD4308-0DA",
               "slug": "8wd4308-0da",
               "url": "https://grupo-electricos.com/product-category/balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios/8wd4308-0da/",
+              "nivel": 3,
+              "padre": "balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios",
+              "productos": 1,
+              "es_modelo": true,
+              "hijos": []
+            },
+            {
+              "clave": "balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios/8wd4408-0cc",
+              "nombre": "8WD4408-0CC",
+              "slug": "8wd4408-0cc",
+              "url": "https://grupo-electricos.com/product-category/balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios/8wd4408-0cc/",
               "nivel": 3,
               "padre": "balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios",
               "productos": 1,
@@ -15981,7 +15992,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/",
       "nivel": 1,
       "padre": null,
-      "productos": 378,
+      "productos": 379,
       "es_modelo": false,
       "hijos": [
         {
@@ -15991,7 +16002,7 @@
           "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/",
           "nivel": 2,
           "padre": "contactores-2",
-          "productos": 95,
+          "productos": 96,
           "es_modelo": false,
           "hijos": [
             {
@@ -17028,7 +17039,7 @@
               "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/",
               "nivel": 3,
               "padre": "contactores-2/accesorios-contactores-2",
-              "productos": 17,
+              "productos": 18,
               "es_modelo": false,
               "hijos": [
                 {
@@ -17252,9 +17263,20 @@
                   "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6/",
                   "nivel": 4,
                   "padre": "contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6",
-                  "productos": 3,
+                  "productos": 4,
                   "es_modelo": false,
                   "hijos": [
+                    {
+                      "clave": "contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6/3ra2913-2aa1",
+                      "nombre": "3RA2913-2AA1",
+                      "slug": "3ra2913-2aa1",
+                      "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6/3ra2913-2aa1/",
+                      "nivel": 5,
+                      "padre": "contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6",
+                      "productos": 1,
+                      "es_modelo": true,
+                      "hijos": []
+                    },
                     {
                       "clave": "contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6/3ra2923-2aa1",
                       "nombre": "3RA2923-2AA1",
@@ -50697,7 +50719,7 @@
       "url": "https://grupo-electricos.com/product-category/balizas-luminosas-acusticas/",
       "nivel": 1,
       "padre": null,
-      "productos": 59,
+      "productos": 60,
       "es_modelo": false
     },
     {
@@ -50707,7 +50729,7 @@
       "url": "https://grupo-electricos.com/product-category/balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios/",
       "nivel": 2,
       "padre": "balizas-luminosas-acusticas",
-      "productos": 23,
+      "productos": 24,
       "es_modelo": false
     },
     {
@@ -50725,6 +50747,16 @@
       "nombre": "8WD4308-0DA",
       "slug": "8wd4308-0da",
       "url": "https://grupo-electricos.com/product-category/balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios/8wd4308-0da/",
+      "nivel": 3,
+      "padre": "balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios",
+      "productos": 1,
+      "es_modelo": true
+    },
+    {
+      "clave": "balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios/8wd4408-0cc",
+      "nombre": "8WD4408-0CC",
+      "slug": "8wd4408-0cc",
+      "url": "https://grupo-electricos.com/product-category/balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios/8wd4408-0cc/",
       "nivel": 3,
       "padre": "balizas-luminosas-acusticas/8wd42-8wd43-8wd44-accesorios",
       "productos": 1,
@@ -59147,7 +59179,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/",
       "nivel": 1,
       "padre": null,
-      "productos": 378,
+      "productos": 379,
       "es_modelo": false
     },
     {
@@ -59157,7 +59189,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/",
       "nivel": 2,
       "padre": "contactores-2",
-      "productos": 95,
+      "productos": 96,
       "es_modelo": false
     },
     {
@@ -60087,7 +60119,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/",
       "nivel": 3,
       "padre": "contactores-2/accesorios-contactores-2",
-      "productos": 17,
+      "productos": 18,
       "es_modelo": false
     },
     {
@@ -60287,8 +60319,18 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6/",
       "nivel": 4,
       "padre": "contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6",
-      "productos": 3,
+      "productos": 4,
       "es_modelo": false
+    },
+    {
+      "clave": "contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6/3ra2913-2aa1",
+      "nombre": "3RA2913-2AA1",
+      "slug": "3ra2913-2aa1",
+      "url": "https://grupo-electricos.com/product-category/contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6/3ra2913-2aa1/",
+      "nivel": 5,
+      "padre": "contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6",
+      "productos": 1,
+      "es_modelo": true
     },
     {
       "clave": "contactores-2/accesorios-contactores-2/sirius-3rh2-3rh6-3rt2-3rt6/inversion-de-giro-sirius-3rh2-3rh6-3rt2-3rt6/3ra2923-2aa1",
