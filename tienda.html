@@ -2193,6 +2193,8 @@ let descuentoPct = 60;
 const CONDICIONES_VENTA = [
   '6 meses de garantía contra defecto de fábrica.',
   'T. Entrega 1-2 días hábiles después del pago.',
+  'Con nota de entrega.',
+  'TASA BINANCE.',
 ];
 // Los de bajo pedido (distribuidores) tardan más en llegar.
 const condicionesDe = (p) => p && p._dist ? CONDICIONES_VENTA.map(c => c.replace(/1-2 días/, '2-5 días')) : CONDICIONES_VENTA;
