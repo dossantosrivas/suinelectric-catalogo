@@ -1,7 +1,7 @@
 {
   "fuente": "https://grupo-electricos.com",
-  "generado": "2026-12-23T18:28:07.544Z",
-  "total_categorias": 3982,
+  "generado": "2026-12-25T18:24:01.289Z",
+  "total_categorias": 3981,
   "arbol": [
     {
       "clave": "allen-bradley",
@@ -26882,7 +26882,7 @@
       "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/",
       "nivel": 1,
       "padre": null,
-      "productos": 55,
+      "productos": 54,
       "es_modelo": false,
       "hijos": [
         {
@@ -27215,7 +27215,7 @@
           "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/serie-3se5/",
           "nivel": 2,
           "padre": "interruptores-de-posicion-finales-de-carrera",
-          "productos": 30,
+          "productos": 29,
           "es_modelo": false,
           "hijos": [
             {
@@ -27370,7 +27370,7 @@
               "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67/",
               "nivel": 3,
               "padre": "interruptores-de-posicion-finales-de-carrera/serie-3se5",
-              "productos": 8,
+              "productos": 7,
               "es_modelo": false,
               "hijos": [
                 {
@@ -27378,17 +27378,6 @@
                   "nombre": "3SE5112-0CB01",
                   "slug": "3se5112-0cb01",
                   "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67/3se5112-0cb01/",
-                  "nivel": 4,
-                  "padre": "interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67",
-                  "productos": 1,
-                  "es_modelo": true,
-                  "hijos": []
-                },
-                {
-                  "clave": "interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67/3se5112-0cc02",
-                  "nombre": "3SE5112-0CC02",
-                  "slug": "3se5112-0cc02",
-                  "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67/3se5112-0cc02/",
                   "nivel": 4,
                   "padre": "interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67",
                   "productos": 1,
@@ -68849,7 +68838,7 @@
       "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/",
       "nivel": 1,
       "padre": null,
-      "productos": 55,
+      "productos": 54,
       "es_modelo": false
     },
     {
@@ -69149,7 +69138,7 @@
       "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/serie-3se5/",
       "nivel": 2,
       "padre": "interruptores-de-posicion-finales-de-carrera",
-      "productos": 30,
+      "productos": 29,
       "es_modelo": false
     },
     {
@@ -69289,7 +69278,7 @@
       "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67/",
       "nivel": 3,
       "padre": "interruptores-de-posicion-finales-de-carrera/serie-3se5",
-      "productos": 8,
+      "productos": 7,
       "es_modelo": false
     },
     {
@@ -69297,16 +69286,6 @@
       "nombre": "3SE5112-0CB01",
       "slug": "3se5112-0cb01",
       "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67/3se5112-0cb01/",
-      "nivel": 4,
-      "padre": "interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67",
-      "productos": 1,
-      "es_modelo": true
-    },
-    {
-      "clave": "interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67/3se5112-0cc02",
-      "nombre": "3SE5112-0CC02",
-      "slug": "3se5112-0cc02",
-      "url": "https://grupo-electricos.com/product-category/interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67/3se5112-0cc02/",
       "nivel": 4,
       "padre": "interruptores-de-posicion-finales-de-carrera/serie-3se5/caja-metalica-aislante-ancho-40-mm-ip67",
       "productos": 1,
