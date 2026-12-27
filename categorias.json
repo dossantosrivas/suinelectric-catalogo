@@ -1,7 +1,7 @@
 {
   "fuente": "https://grupo-electricos.com",
-  "generado": "2026-12-26T17:48:09.925Z",
-  "total_categorias": 3974,
+  "generado": "2026-12-27T18:03:28.035Z",
+  "total_categorias": 3982,
   "arbol": [
     {
       "clave": "allen-bradley",
@@ -7504,7 +7504,7 @@
       "url": "https://grupo-electricos.com/product-category/bornes-de-conexion/",
       "nivel": 1,
       "padre": null,
-      "productos": 91,
+      "productos": 92,
       "es_modelo": false,
       "hijos": [
         {
@@ -7995,7 +7995,7 @@
           "url": "https://grupo-electricos.com/product-category/bornes-de-conexion/conexion-a-tierra/",
           "nivel": 2,
           "padre": "bornes-de-conexion",
-          "productos": 6,
+          "productos": 7,
           "es_modelo": false,
           "hijos": [
             {
@@ -8039,9 +8039,20 @@
               "url": "https://grupo-electricos.com/product-category/bornes-de-conexion/conexion-a-tierra/de-tornillo/",
               "nivel": 3,
               "padre": "bornes-de-conexion/conexion-a-tierra",
-              "productos": 4,
+              "productos": 5,
               "es_modelo": false,
               "hijos": [
+                {
+                  "clave": "bornes-de-conexion/conexion-a-tierra/de-tornillo/8wa1011-1pf00",
+                  "nombre": "8WA1011-1PF00",
+                  "slug": "8wa1011-1pf00",
+                  "url": "https://grupo-electricos.com/product-category/bornes-de-conexion/conexion-a-tierra/de-tornillo/8wa1011-1pf00/",
+                  "nivel": 4,
+                  "padre": "bornes-de-conexion/conexion-a-tierra/de-tornillo",
+                  "productos": 1,
+                  "es_modelo": true,
+                  "hijos": []
+                },
                 {
                   "clave": "bornes-de-conexion/conexion-a-tierra/de-tornillo/8wa1011-1pg00",
                   "nombre": "8WA1011-1PG00",
@@ -10504,7 +10515,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/",
       "nivel": 1,
       "padre": null,
-      "productos": 263,
+      "productos": 266,
       "es_modelo": false,
       "hijos": [
         {
@@ -11511,7 +11522,7 @@
           "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/",
           "nivel": 2,
           "padre": "breakers-en-caja-moldeada",
-          "productos": 77,
+          "productos": 79,
           "es_modelo": false,
           "hijos": [
             {
@@ -12334,7 +12345,7 @@
               "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/",
               "nivel": 3,
               "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp",
-              "productos": 11,
+              "productos": 12,
               "es_modelo": false,
               "hijos": [
                 {
@@ -12344,7 +12355,7 @@
                   "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/",
                   "nivel": 4,
                   "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac",
-                  "productos": 11,
+                  "productos": 12,
                   "es_modelo": false,
                   "hijos": [
                     {
@@ -12354,7 +12365,7 @@
                       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/",
                       "nivel": 5,
                       "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac",
-                      "productos": 5,
+                      "productos": 6,
                       "es_modelo": false,
                       "hijos": [
                         {
@@ -12384,6 +12395,17 @@
                           "nombre": "3VM1112-4EE32-0AA0",
                           "slug": "3vm1112-4ee32-0aa0",
                           "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3vm1112-4ee32-0aa0/",
+                          "nivel": 6,
+                          "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac",
+                          "productos": 1,
+                          "es_modelo": true,
+                          "hijos": []
+                        },
+                        {
+                          "clave": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3vm1112-4ee36-0aa0",
+                          "nombre": "3VM1112-4EE36-0AA0",
+                          "slug": "3vm1112-4ee36-0aa0",
+                          "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3vm1112-4ee36-0aa0/",
                           "nivel": 6,
                           "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac",
                           "productos": 1,
@@ -12561,9 +12583,20 @@
               "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma/",
               "nivel": 3,
               "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp",
-              "productos": 1,
+              "productos": 2,
               "es_modelo": false,
               "hijos": [
+                {
+                  "clave": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma/3vm9988-0aa12",
+                  "nombre": "3VM9988-0AA12",
+                  "slug": "3vm9988-0aa12",
+                  "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma/3vm9988-0aa12/",
+                  "nivel": 4,
+                  "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma",
+                  "productos": 1,
+                  "es_modelo": true,
+                  "hijos": []
+                },
                 {
                   "clave": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma/3vm9988-0ab12",
                   "nombre": "3VM9988-0AB12",
@@ -12586,7 +12619,7 @@
           "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/",
           "nivel": 2,
           "padre": "breakers-en-caja-moldeada",
-          "productos": 124,
+          "productos": 125,
           "es_modelo": false,
           "hijos": [
             {
@@ -12663,7 +12696,7 @@
               "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/",
               "nivel": 3,
               "padre": "breakers-en-caja-moldeada/breakers-3vf-3vt",
-              "productos": 81,
+              "productos": 82,
               "es_modelo": false,
               "hijos": [
                 {
@@ -12673,7 +12706,7 @@
                   "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios/",
                   "nivel": 4,
                   "padre": "breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios",
-                  "productos": 27,
+                  "productos": 28,
                   "es_modelo": false,
                   "hijos": [
                     {
@@ -12714,6 +12747,17 @@
                       "nombre": "3VT9200-4RC30",
                       "slug": "3vt9200-4rc30",
                       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios/3vt9200-4rc30/",
+                      "nivel": 5,
+                      "padre": "breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios",
+                      "productos": 1,
+                      "es_modelo": true,
+                      "hijos": []
+                    },
+                    {
+                      "clave": "breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios/3vt9200-4tc30",
+                      "nombre": "3VT9200-4TC30",
+                      "slug": "3vt9200-4tc30",
+                      "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios/3vt9200-4tc30/",
                       "nivel": 5,
                       "padre": "breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios",
                       "productos": 1,
@@ -14399,7 +14443,7 @@
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/",
       "nivel": 1,
       "padre": null,
-      "productos": 85,
+      "productos": 86,
       "es_modelo": false,
       "hijos": [
         {
@@ -14733,7 +14777,7 @@
           "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/cintas-de-amarre/",
           "nivel": 2,
           "padre": "cableado-y-accesorios-para-tableros",
-          "productos": 1,
+          "productos": 2,
           "es_modelo": false,
           "hijos": [
             {
@@ -14741,6 +14785,17 @@
               "nombre": "PKB100X2.5",
               "slug": "pkb100x2-5",
               "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/cintas-de-amarre/pkb100x2-5/",
+              "nivel": 3,
+              "padre": "cableado-y-accesorios-para-tableros/cintas-de-amarre",
+              "productos": 1,
+              "es_modelo": true,
+              "hijos": []
+            },
+            {
+              "clave": "cableado-y-accesorios-para-tableros/cintas-de-amarre/pkb200x2-5",
+              "nombre": "PKB200X2.5",
+              "slug": "pkb200x2-5",
+              "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/cintas-de-amarre/pkb200x2-5/",
               "nivel": 3,
               "padre": "cableado-y-accesorios-para-tableros/cintas-de-amarre",
               "productos": 1,
@@ -15937,7 +15992,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/",
       "nivel": 1,
       "padre": null,
-      "productos": 378,
+      "productos": 379,
       "es_modelo": false,
       "hijos": [
         {
@@ -19243,7 +19298,7 @@
           "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/",
           "nivel": 2,
           "padre": "contactores-2",
-          "productos": 91,
+          "productos": 92,
           "es_modelo": false,
           "hijos": [
             {
@@ -19287,7 +19342,7 @@
               "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/",
               "nivel": 3,
               "padre": "contactores-2/sirius-3rt1-3rt2-3rt6",
-              "productos": 27,
+              "productos": 28,
               "es_modelo": false,
               "hijos": [
                 {
@@ -19297,7 +19352,7 @@
                   "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/",
                   "nivel": 4,
                   "padre": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00",
-                  "productos": 20,
+                  "productos": 21,
                   "es_modelo": false,
                   "hijos": [
                     {
@@ -19341,7 +19396,7 @@
                       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp/",
                       "nivel": 5,
                       "padre": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna",
-                      "productos": 7,
+                      "productos": 8,
                       "es_modelo": false,
                       "hijos": [
                         {
@@ -19393,6 +19448,17 @@
                           "nombre": "3RT2016-1AN21",
                           "slug": "3rt2016-1an21",
                           "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp/3rt2016-1an21/",
+                          "nivel": 6,
+                          "padre": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp",
+                          "productos": 1,
+                          "es_modelo": true,
+                          "hijos": []
+                        },
+                        {
+                          "clave": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp/3rt6016-1ab01",
+                          "nombre": "3RT6016-1AB01",
+                          "slug": "3rt6016-1ab01",
+                          "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp/3rt6016-1ab01/",
                           "nivel": 6,
                           "padre": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp",
                           "productos": 1,
@@ -23032,7 +23098,7 @@
       "url": "https://grupo-electricos.com/product-category/guardamotores/",
       "nivel": 1,
       "padre": null,
-      "productos": 129,
+      "productos": 131,
       "es_modelo": false,
       "hijos": [
         {
@@ -23921,7 +23987,7 @@
           "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/",
           "nivel": 2,
           "padre": "guardamotores",
-          "productos": 71,
+          "productos": 73,
           "es_modelo": false,
           "hijos": [
             {
@@ -24873,9 +24939,20 @@
               "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp/",
               "nivel": 3,
               "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6",
-              "productos": 2,
+              "productos": 3,
               "es_modelo": false,
               "hijos": [
+                {
+                  "clave": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp/3rv1041-4ka10",
+                  "nombre": "3RV1041-4KA10",
+                  "slug": "3rv1041-4ka10",
+                  "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp/3rv1041-4ka10/",
+                  "nivel": 4,
+                  "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp",
+                  "productos": 1,
+                  "es_modelo": true,
+                  "hijos": []
+                },
                 {
                   "clave": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp/3rv2041-4ka10",
                   "nombre": "3RV2041-4KA10",
@@ -24907,7 +24984,7 @@
               "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp/",
               "nivel": 3,
               "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6",
-              "productos": 1,
+              "productos": 2,
               "es_modelo": false,
               "hijos": [
                 {
@@ -24915,6 +24992,17 @@
                   "nombre": "3RV2041-4YA10",
                   "slug": "3rv2041-4ya10",
                   "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp/3rv2041-4ya10/",
+                  "nivel": 4,
+                  "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp",
+                  "productos": 1,
+                  "es_modelo": true,
+                  "hijos": []
+                },
+                {
+                  "clave": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp/3rv5041-4la10",
+                  "nombre": "3RV5041-4LA10",
+                  "slug": "3rv5041-4la10",
+                  "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp/3rv5041-4la10/",
                   "nivel": 4,
                   "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp",
                   "productos": 1,
@@ -51501,7 +51589,7 @@
       "url": "https://grupo-electricos.com/product-category/bornes-de-conexion/",
       "nivel": 1,
       "padre": null,
-      "productos": 91,
+      "productos": 92,
       "es_modelo": false
     },
     {
@@ -51941,7 +52029,7 @@
       "url": "https://grupo-electricos.com/product-category/bornes-de-conexion/conexion-a-tierra/",
       "nivel": 2,
       "padre": "bornes-de-conexion",
-      "productos": 6,
+      "productos": 7,
       "es_modelo": false
     },
     {
@@ -51981,8 +52069,18 @@
       "url": "https://grupo-electricos.com/product-category/bornes-de-conexion/conexion-a-tierra/de-tornillo/",
       "nivel": 3,
       "padre": "bornes-de-conexion/conexion-a-tierra",
-      "productos": 4,
+      "productos": 5,
       "es_modelo": false
+    },
+    {
+      "clave": "bornes-de-conexion/conexion-a-tierra/de-tornillo/8wa1011-1pf00",
+      "nombre": "8WA1011-1PF00",
+      "slug": "8wa1011-1pf00",
+      "url": "https://grupo-electricos.com/product-category/bornes-de-conexion/conexion-a-tierra/de-tornillo/8wa1011-1pf00/",
+      "nivel": 4,
+      "padre": "bornes-de-conexion/conexion-a-tierra/de-tornillo",
+      "productos": 1,
+      "es_modelo": true
     },
     {
       "clave": "bornes-de-conexion/conexion-a-tierra/de-tornillo/8wa1011-1pg00",
@@ -54191,7 +54289,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/",
       "nivel": 1,
       "padre": null,
-      "productos": 263,
+      "productos": 266,
       "es_modelo": false
     },
     {
@@ -55081,7 +55179,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/",
       "nivel": 2,
       "padre": "breakers-en-caja-moldeada",
-      "productos": 77,
+      "productos": 79,
       "es_modelo": false
     },
     {
@@ -55821,7 +55919,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/",
       "nivel": 3,
       "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp",
-      "productos": 11,
+      "productos": 12,
       "es_modelo": false
     },
     {
@@ -55831,7 +55929,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/",
       "nivel": 4,
       "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac",
-      "productos": 11,
+      "productos": 12,
       "es_modelo": false
     },
     {
@@ -55841,7 +55939,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/",
       "nivel": 5,
       "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac",
-      "productos": 5,
+      "productos": 6,
       "es_modelo": false
     },
     {
@@ -55869,6 +55967,16 @@
       "nombre": "3VM1112-4EE32-0AA0",
       "slug": "3vm1112-4ee32-0aa0",
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3vm1112-4ee32-0aa0/",
+      "nivel": 6,
+      "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac",
+      "productos": 1,
+      "es_modelo": true
+    },
+    {
+      "clave": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3vm1112-4ee36-0aa0",
+      "nombre": "3VM1112-4EE36-0AA0",
+      "slug": "3vm1112-4ee36-0aa0",
+      "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3vm1112-4ee36-0aa0/",
       "nivel": 6,
       "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/capacidad-de-ruptura-55-36-ka-240-415-vac/dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac/3-polos-tm210-atfm-dispardor-de-sobrecarga-regulable-capacidad-de-ruptura-55-36-ka-240-415-vac",
       "productos": 1,
@@ -56021,8 +56129,18 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma/",
       "nivel": 3,
       "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp",
-      "productos": 1,
+      "productos": 2,
       "es_modelo": false
+    },
+    {
+      "clave": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma/3vm9988-0aa12",
+      "nombre": "3VM9988-0AA12",
+      "slug": "3vm9988-0aa12",
+      "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma/3vm9988-0aa12/",
+      "nivel": 4,
+      "padre": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma",
+      "productos": 1,
+      "es_modelo": true
     },
     {
       "clave": "breakers-en-caja-moldeada/3vm1-hasta-630-amp/contactos-auxiliares-y-de-alarma/3vm9988-0ab12",
@@ -56041,7 +56159,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/",
       "nivel": 2,
       "padre": "breakers-en-caja-moldeada",
-      "productos": 124,
+      "productos": 125,
       "es_modelo": false
     },
     {
@@ -56111,7 +56229,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/",
       "nivel": 3,
       "padre": "breakers-en-caja-moldeada/breakers-3vf-3vt",
-      "productos": 81,
+      "productos": 82,
       "es_modelo": false
     },
     {
@@ -56121,7 +56239,7 @@
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios/",
       "nivel": 4,
       "padre": "breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios",
-      "productos": 27,
+      "productos": 28,
       "es_modelo": false
     },
     {
@@ -56159,6 +56277,16 @@
       "nombre": "3VT9200-4RC30",
       "slug": "3vt9200-4rc30",
       "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios/3vt9200-4rc30/",
+      "nivel": 5,
+      "padre": "breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios",
+      "productos": 1,
+      "es_modelo": true
+    },
+    {
+      "clave": "breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios/3vt9200-4tc30",
+      "nombre": "3VT9200-4TC30",
+      "slug": "3vt9200-4tc30",
+      "url": "https://grupo-electricos.com/product-category/breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios/3vt9200-4tc30/",
       "nivel": 5,
       "padre": "breakers-en-caja-moldeada/breakers-3vf-3vt/3vt-accesorios/accesorios-de-conexion-3vt-accesorios",
       "productos": 1,
@@ -57661,7 +57789,7 @@
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/",
       "nivel": 1,
       "padre": null,
-      "productos": 85,
+      "productos": 86,
       "es_modelo": false
     },
     {
@@ -57961,7 +58089,7 @@
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/cintas-de-amarre/",
       "nivel": 2,
       "padre": "cableado-y-accesorios-para-tableros",
-      "productos": 1,
+      "productos": 2,
       "es_modelo": false
     },
     {
@@ -57969,6 +58097,16 @@
       "nombre": "PKB100X2.5",
       "slug": "pkb100x2-5",
       "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/cintas-de-amarre/pkb100x2-5/",
+      "nivel": 3,
+      "padre": "cableado-y-accesorios-para-tableros/cintas-de-amarre",
+      "productos": 1,
+      "es_modelo": true
+    },
+    {
+      "clave": "cableado-y-accesorios-para-tableros/cintas-de-amarre/pkb200x2-5",
+      "nombre": "PKB200X2.5",
+      "slug": "pkb200x2-5",
+      "url": "https://grupo-electricos.com/product-category/cableado-y-accesorios-para-tableros/cintas-de-amarre/pkb200x2-5/",
       "nivel": 3,
       "padre": "cableado-y-accesorios-para-tableros/cintas-de-amarre",
       "productos": 1,
@@ -59041,7 +59179,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/",
       "nivel": 1,
       "padre": null,
-      "productos": 378,
+      "productos": 379,
       "es_modelo": false
     },
     {
@@ -61991,7 +62129,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/",
       "nivel": 2,
       "padre": "contactores-2",
-      "productos": 91,
+      "productos": 92,
       "es_modelo": false
     },
     {
@@ -62031,7 +62169,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/",
       "nivel": 3,
       "padre": "contactores-2/sirius-3rt1-3rt2-3rt6",
-      "productos": 27,
+      "productos": 28,
       "es_modelo": false
     },
     {
@@ -62811,7 +62949,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/",
       "nivel": 4,
       "padre": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00",
-      "productos": 20,
+      "productos": 21,
       "es_modelo": false
     },
     {
@@ -62851,7 +62989,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp/",
       "nivel": 5,
       "padre": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna",
-      "productos": 7,
+      "productos": 8,
       "es_modelo": false
     },
     {
@@ -62899,6 +63037,16 @@
       "nombre": "3RT2016-1AN21",
       "slug": "3rt2016-1an21",
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp/3rt2016-1an21/",
+      "nivel": 6,
+      "padre": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp",
+      "productos": 1,
+      "es_modelo": true
+    },
+    {
+      "clave": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp/3rt6016-1ab01",
+      "nombre": "3RT6016-1AB01",
+      "slug": "3rt6016-1ab01",
+      "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp/3rt6016-1ab01/",
       "nivel": 6,
       "padre": "contactores-2/sirius-3rt1-3rt2-3rt6/tamano-s00/bobina-corriente-alterna/9-amp",
       "productos": 1,
@@ -65351,7 +65499,7 @@
       "url": "https://grupo-electricos.com/product-category/guardamotores/",
       "nivel": 1,
       "padre": null,
-      "productos": 129,
+      "productos": 131,
       "es_modelo": false
     },
     {
@@ -65851,7 +65999,7 @@
       "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/",
       "nivel": 2,
       "padre": "guardamotores",
-      "productos": 71,
+      "productos": 73,
       "es_modelo": false
     },
     {
@@ -66701,8 +66849,18 @@
       "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp/",
       "nivel": 3,
       "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6",
-      "productos": 2,
+      "productos": 3,
       "es_modelo": false
+    },
+    {
+      "clave": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp/3rv1041-4ka10",
+      "nombre": "3RV1041-4KA10",
+      "slug": "3rv1041-4ka10",
+      "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp/3rv1041-4ka10/",
+      "nivel": 4,
+      "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp",
+      "productos": 1,
+      "es_modelo": true
     },
     {
       "clave": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/57-a-75-amp/3rv2041-4ka10",
@@ -66731,7 +66889,7 @@
       "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp/",
       "nivel": 3,
       "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6",
-      "productos": 1,
+      "productos": 2,
       "es_modelo": false
     },
     {
@@ -66739,6 +66897,16 @@
       "nombre": "3RV2041-4YA10",
       "slug": "3rv2041-4ya10",
       "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp/3rv2041-4ya10/",
+      "nivel": 4,
+      "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp",
+      "productos": 1,
+      "es_modelo": true
+    },
+    {
+      "clave": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp/3rv5041-4la10",
+      "nombre": "3RV5041-4LA10",
+      "slug": "3rv5041-4la10",
+      "url": "https://grupo-electricos.com/product-category/guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp/3rv5041-4la10/",
       "nivel": 4,
       "padre": "guardamotores/termomagneticos-sirius-3rv1-3rv2-3rv5-3rv6/70-a-90amp",
       "productos": 1,
