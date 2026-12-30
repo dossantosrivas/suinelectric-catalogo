@@ -1,7 +1,7 @@
 {
   "fuente": "https://grupo-electricos.com",
-  "generado": "2026-12-29T19:07:58.184Z",
-  "total_categorias": 3982,
+  "generado": "2026-12-30T19:00:50.839Z",
+  "total_categorias": 3981,
   "arbol": [
     {
       "clave": "allen-bradley",
@@ -15992,7 +15992,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/",
       "nivel": 1,
       "padre": null,
-      "productos": 379,
+      "productos": 378,
       "es_modelo": false,
       "hijos": [
         {
@@ -20634,7 +20634,7 @@
           "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/",
           "nivel": 2,
           "padre": "contactores-2",
-          "productos": 54,
+          "productos": 53,
           "es_modelo": false,
           "hijos": [
             {
@@ -20644,7 +20644,7 @@
               "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/",
               "nivel": 3,
               "padre": "contactores-2/sirius-3rt1-3rt5",
-              "productos": 24,
+              "productos": 23,
               "es_modelo": false,
               "hijos": [
                 {
@@ -20654,7 +20654,7 @@
                   "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5/",
                   "nivel": 4,
                   "padre": "contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5",
-                  "productos": 8,
+                  "productos": 7,
                   "es_modelo": false,
                   "hijos": [
                     {
@@ -20728,17 +20728,6 @@
                       "nombre": "3RT5054-1AP36",
                       "slug": "3rt5054-1ap36",
                       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5/3rt5054-1ap36/",
-                      "nivel": 5,
-                      "padre": "contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5",
-                      "productos": 1,
-                      "es_modelo": true,
-                      "hijos": []
-                    },
-                    {
-                      "clave": "contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5/3rt5054-1ar36",
-                      "nombre": "3RT5054-1AR36",
-                      "slug": "3rt5054-1ar36",
-                      "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5/3rt5054-1ar36/",
                       "nivel": 5,
                       "padre": "contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5",
                       "productos": 1,
@@ -59179,7 +59168,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/",
       "nivel": 1,
       "padre": null,
-      "productos": 379,
+      "productos": 378,
       "es_modelo": false
     },
     {
@@ -63319,7 +63308,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/",
       "nivel": 2,
       "padre": "contactores-2",
-      "productos": 54,
+      "productos": 53,
       "es_modelo": false
     },
     {
@@ -63329,7 +63318,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/",
       "nivel": 3,
       "padre": "contactores-2/sirius-3rt1-3rt5",
-      "productos": 24,
+      "productos": 23,
       "es_modelo": false
     },
     {
@@ -63339,7 +63328,7 @@
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5/",
       "nivel": 4,
       "padre": "contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5",
-      "productos": 8,
+      "productos": 7,
       "es_modelo": false
     },
     {
@@ -63407,16 +63396,6 @@
       "nombre": "3RT5054-1AP36",
       "slug": "3rt5054-1ap36",
       "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5/3rt5054-1ap36/",
-      "nivel": 5,
-      "padre": "contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5",
-      "productos": 1,
-      "es_modelo": true
-    },
-    {
-      "clave": "contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5/3rt5054-1ar36",
-      "nombre": "3RT5054-1AR36",
-      "slug": "3rt5054-1ar36",
-      "url": "https://grupo-electricos.com/product-category/contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5/3rt5054-1ar36/",
       "nivel": 5,
       "padre": "contactores-2/sirius-3rt1-3rt5/tamano-s6-sirius-3rt1-3rt5/115-amp-tamano-s6-sirius-3rt1-3rt5",
       "productos": 1,
